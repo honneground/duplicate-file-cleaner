@@ -46,3 +46,9 @@ Try or install the offline-ready Progressive Web App from [GitHub Pages](https:/
 ## Related Projects
 
 Built on the shared [duplicate-cleaner-core](https://github.com/honneground/duplicate-cleaner-core) Rust backend and Material 3 Expressive UI shell. See also the sister app [Duplicate Image Cleaner](https://github.com/honneground/duplicate-image-cleaner) for exact pixel deduplication across image formats.
+
+## License
+
+Copyright (C) 2026 honneground
+
+This project is licensed under the [GNU General Public License v3.0](LICENSE) (`GPL-3.0-only`).
