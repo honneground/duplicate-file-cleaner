@@ -11,6 +11,9 @@ const DUP_BURST_PATH =
 const CMP_CLOVER_PATH =
   "M333.5,138.0 C333.5,142.8 334.6,147.8 335.7,153.5 C336.8,159.2 337.9,165.7 337.1,172.1 C336.4,178.6 333.7,184.8 329.3,189.3 C324.8,193.7 318.6,196.4 312.1,197.1 C305.7,197.9 299.2,196.8 293.5,195.7 C287.8,194.6 282.8,193.5 278.0,193.5 C273.2,193.5 268.2,194.6 262.5,195.7 C256.8,196.8 250.3,197.9 243.9,197.1 C237.4,196.4 231.2,193.7 226.7,189.3 C222.3,184.8 219.6,178.6 218.9,172.1 C218.1,165.7 219.2,159.2 220.3,153.5 C221.4,147.8 222.5,142.8 222.5,138.0 C222.5,133.2 221.4,128.2 220.3,122.5 C219.2,116.8 218.1,110.3 218.9,103.9 C219.6,97.4 222.3,91.2 226.7,86.7 C231.2,82.3 237.4,79.6 243.9,78.9 C250.3,78.1 256.8,79.2 262.5,80.3 C268.2,81.4 273.2,82.5 278.0,82.5 C282.8,82.5 287.8,81.4 293.5,80.3 C299.2,79.2 305.7,78.1 312.1,78.9 C318.6,79.6 324.8,82.3 329.3,86.7 C333.7,91.2 336.4,97.4 337.1,103.9 C337.9,110.3 336.8,116.8 335.7,122.5 C334.6,128.2 333.5,133.2 333.5,138.0 Z";
 
+const CMP_BURST_PATH =
+  "M360.0,56.0 C357.1,58.4 354.3,60.2 353.9,62.3 C353.6,64.4 355.6,67.1 357.5,70.4 C359.3,73.6 360.5,77.4 359.1,79.8 C357.8,82.1 354.0,83.0 350.2,83.0 C346.4,83.0 343.1,82.6 341.5,84.0 C339.8,85.3 339.7,88.7 339.0,92.4 C338.3,96.1 336.8,99.7 334.2,100.6 C331.6,101.6 328.2,99.8 325.3,97.4 C322.4,95.0 320.1,92.5 318.0,92.5 C315.9,92.5 313.6,95.0 310.7,97.4 C307.8,99.8 304.4,101.6 301.8,100.6 C299.2,99.7 297.7,96.1 297.0,92.4 C296.3,88.7 296.2,85.3 294.5,84.0 C292.9,82.6 289.6,83.0 285.8,83.0 C282.0,83.0 278.2,82.1 276.9,79.8 C275.5,77.4 276.7,73.6 278.5,70.4 C280.4,67.1 282.4,64.4 282.1,62.3 C281.7,60.2 278.9,58.4 276.0,56.0 C273.1,53.6 270.7,50.5 271.2,47.8 C271.7,45.0 275.0,42.9 278.5,41.6 C282.1,40.3 285.3,39.6 286.4,37.8 C287.5,35.9 286.5,32.7 285.8,29.0 C285.2,25.3 285.4,21.4 287.5,19.6 C289.6,17.8 293.4,18.4 297.0,19.6 C300.6,20.9 303.5,22.4 305.5,21.7 C307.5,21.0 308.8,17.9 310.7,14.6 C312.6,11.4 315.2,8.5 318.0,8.5 C320.8,8.5 323.4,11.4 325.3,14.6 C327.2,17.9 328.5,21.0 330.5,21.7 C332.5,22.4 335.4,20.9 339.0,19.6 C342.6,18.4 346.4,17.8 348.5,19.6 C350.6,21.4 350.8,25.3 350.2,29.0 C349.5,32.7 348.5,35.9 349.6,37.7 C350.7,39.6 353.9,40.3 357.5,41.6 C361.0,42.9 364.3,45.0 364.8,47.8 C365.3,50.5 362.9,53.6 360.0,56.0 Z";
+
 /** Distinct Material 3 Expressive editorial hero illustrations for Duplicate File Cleaner. */
 export function ScanHeroArt({ compare }: ScanHeroArtProps) {
   if (compare) {
@@ -22,38 +25,72 @@ export function ScanHeroArt({ compare }: ScanHeroArtProps) {
           <g transform="translate(56 62)">
             <path
               d="M0 14 A12 12 0 0 1 12 2 H34 L44 12 H76 A12 12 0 0 1 88 24 V82 A12 12 0 0 1 76 94 H12 A12 12 0 0 1 0 82 Z"
-              fill="var(--md-sys-color-primary-container)"
+              fill="#F4FFFD"
             />
-            <rect x="14" y="34" width="60" height="8" rx="4" fill="var(--md-sys-color-primary)" />
-            <rect x="14" y="50" width="46" height="8" rx="4" fill="var(--md-sys-color-primary)" fillOpacity="0.65" />
-            <rect x="14" y="66" width="34" height="8" rx="4" fill="var(--md-sys-color-primary)" fillOpacity="0.4" />
+            <rect x="14" y="34" width="60" height="8" rx="4" fill="#0B6B6B" />
+            <rect x="14" y="50" width="46" height="8" rx="4" fill="#0B6B6B" fillOpacity="0.65" />
+            <rect x="14" y="66" width="34" height="8" rx="4" fill="#0B6B6B" fillOpacity="0.4" />
             <circle cx="70" cy="70" r="17" fill="var(--md-sys-color-primary)" />
-            <path d="M63 70 L68 75 L78 65" stroke="var(--md-sys-color-on-primary)" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" />
+            <path
+              d="M63 70 L68 75 L78 65"
+              stroke="var(--md-sys-color-on-primary)"
+              strokeWidth="3.2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
           </g>
 
-          {/* Right organic clover chamber with incoming target file sheets */}
+          {/* Right organic clover chamber with chamfered dog-ear target file sheet */}
           <path d={CMP_CLOVER_PATH} fill="var(--hero-chamber-bg)" />
           <g transform="translate(278 138) rotate(8)">
-            <rect x="-32" y="-38" width="64" height="76" rx="12" fill="#F4FFFD" />
-            <path d="M12 -38 V-24 A4 4 0 0 0 16 -20 H32 Z" fill="var(--md-sys-color-primary-container)" />
-            <rect x="-20" y="-12" width="22" height="7" rx="3.5" fill="var(--md-sys-color-tertiary)" />
-            <rect x="-20" y="2" width="40" height="6.5" rx="3.25" fill="var(--md-sys-color-primary)" />
-            <rect x="-20" y="14" width="30" height="6.5" rx="3.25" fill="var(--md-sys-color-primary)" fillOpacity="0.65" />
+            <path
+              d="M-20 -38 H12 L32 -18 V26 A12 12 0 0 1 20 38 H-20 A12 12 0 0 1 -32 26 V-26 A12 12 0 0 1 -20 -38 Z"
+              fill="#F4FFFD"
+            />
+            <path d="M12 -38 V-22 A4 4 0 0 0 16 -18 H32 Z" fill="#8CD8D0" />
+            <rect x="-20" y="-12" width="22" height="7" rx="3.5" fill="#FF9E6D" />
+            <rect x="-20" y="2" width="40" height="6.5" rx="3.25" fill="#0B6B6B" />
+            <rect x="-20" y="14" width="30" height="6.5" rx="3.25" fill="#0B6B6B" fillOpacity="0.55" />
           </g>
 
-          <rect x="180" y="182" width="34" height="12" rx="6" fill="var(--md-sys-color-tertiary)" transform="rotate(-7 197 188)" />
+          <rect
+            x="180"
+            y="182"
+            width="34"
+            height="12"
+            rx="6"
+            fill="var(--md-sys-color-tertiary)"
+            transform="rotate(-7 197 188)"
+          />
           <circle cx="204" cy="40" r="8" fill="var(--md-sys-color-primary)" />
         </g>
 
         <g className="hero-bridge-group">
-          <rect x="148" y="102" width="76" height="26" rx="13" fill="var(--md-sys-color-primary)" />
+          <rect x="148" y="98" width="76" height="34" rx="17" fill="var(--md-sys-color-primary)" />
           <path
-            d="M170 111 H200 M194 106 L200 111 L194 116 M202 119 H172 M178 114 L172 119 L178 124"
+            d="M170 108 H202 M196.5 104 L202 108 L196.5 112 M202 122 H170 M175.5 118 L170 122 L175.5 126"
             stroke="var(--md-sys-color-on-primary)"
-            strokeWidth="2.4"
+            strokeWidth="2.6"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
+        </g>
+
+        <g className="hero-badge-group">
+          <path d={CMP_BURST_PATH} fill="var(--hero-badge-compare-bg)" />
+          <g transform="translate(318 56)">
+            <path
+              d="M0 -19 L17 -11 V3 C17 13 9 20 0 24 C-9 20 -17 13 -17 3 V-11 Z"
+              fill="var(--hero-badge-ink)"
+            />
+            <path
+              d="M-6.5 2 L-2 6.5 L7.5 -3.5"
+              stroke="var(--hero-badge-compare-bg)"
+              strokeWidth="4"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </g>
         </g>
       </svg>
     );
@@ -61,45 +98,76 @@ export function ScanHeroArt({ compare }: ScanHeroArtProps) {
 
   return (
     <svg className="hero-svg" viewBox="0 0 380 230" fill="none" aria-hidden="true">
+      <defs>
+        <clipPath id="hero-file-dup-blob-clip">
+          <path d={DUP_BLOB_PATH} />
+        </clipPath>
+      </defs>
+
       <g className="hero-blob-group">
         <path d={DUP_BLOB_PATH} fill="var(--hero-blob-bg)" />
-        <path d={DUP_BURST_PATH} fill="var(--md-sys-color-tertiary-container)" />
-        <circle cx="310" cy="60" r="14" fill="var(--md-sys-color-tertiary)" />
-        <rect x="272" y="156" width="52" height="16" rx="8" fill="var(--md-sys-color-primary-container)" transform="rotate(-12 298 164)" />
-        <circle cx="246" cy="184" r="7.5" fill="var(--md-sys-color-primary)" />
-      </g>
 
-      {/* Back tilted matching file sheet */}
-      <g className="hero-back-card-group" transform="translate(132 126) rotate(-13)">
-        <rect x="-46" y="-58" width="92" height="114" rx="16" fill="var(--hero-back-card)" />
-        <rect x="-28" y="-30" width="56" height="9" rx="4.5" fill="var(--hero-back-peak)" />
-        <rect x="-28" y="-12" width="44" height="9" rx="4.5" fill="var(--hero-back-peak)" fillOpacity="0.7" />
-        <rect x="-28" y="6" width="32" height="9" rx="4.5" fill="var(--hero-back-peak)" fillOpacity="0.45" />
-      </g>
+        <g clipPath="url(#hero-file-dup-blob-clip)">
+          <g stroke="var(--hero-stripe-color)" strokeWidth="5.5" strokeLinecap="round">
+            <line x1="46" y1="106" x2="86" y2="36" />
+            <line x1="82" y1="126" x2="128" y2="42" />
+            <line x1="138" y1="108" x2="178" y2="36" />
+            <line x1="178" y1="130" x2="224" y2="50" />
+            <line x1="196" y1="192" x2="238" y2="120" />
+          </g>
+          <path d="M40 180 Q142 156 244 182 L244 232 L40 232 Z" fill="var(--hero-ground-bg)" />
+        </g>
 
-      {/* Front crisp file sheet with folded corner & hash match badge */}
-      <g className="hero-front-card-group" transform="translate(212 120) rotate(7)">
-        <path
-          d="M-36 -58 H20 L48 -30 V44 A16 16 0 0 1 32 60 H-36 A16 16 0 0 1 -52 44 V-42 A16 16 0 0 1 -36 -58 Z"
-          fill="#F4FFFD"
+        {/* Back tilted matching file sheet */}
+        <g transform="translate(106 132) rotate(-14)">
+          <rect x="-44" y="-54" width="88" height="108" rx="15" fill="var(--hero-back-card)" />
+          <rect x="-26" y="-26" width="52" height="8.5" rx="4.25" fill="var(--hero-back-peak)" />
+          <rect x="-26" y="-9" width="40" height="8.5" rx="4.25" fill="var(--hero-back-peak)" fillOpacity="0.72" />
+          <rect x="-26" y="8" width="28" height="8.5" rx="4.25" fill="var(--hero-back-peak)" fillOpacity="0.48" />
+        </g>
+
+        {/* Front crisp file sheet with chamfered folded corner */}
+        <g transform="translate(194 114) rotate(7)">
+          <path
+            d="M-36 -58 H20 L48 -30 V44 A16 16 0 0 1 32 60 H-36 A16 16 0 0 1 -52 44 V-42 A16 16 0 0 1 -36 -58 Z"
+            fill="#F4FFFD"
+          />
+          <path d="M20 -58 V-36 A6 6 0 0 0 26 -30 H48 Z" fill="#8CD8D0" />
+          <rect x="-32" y="-22" width="34" height="11" rx="5.5" fill="#FF9E6D" />
+          <rect x="-32" y="2" width="60" height="10" rx="5" fill="#0B6B6B" />
+          <rect x="-32" y="20" width="48" height="10" rx="5" fill="#0B6B6B" fillOpacity="0.68" />
+          <rect x="-32" y="38" width="30" height="9" rx="4.5" fill="#0B6B6B" fillOpacity="0.4" />
+        </g>
+
+        {/* Wide-spread geometric counterweights */}
+        <rect
+          x="32"
+          y="38"
+          width="34"
+          height="14"
+          rx="7"
+          fill="var(--md-sys-color-primary)"
+          transform="rotate(-24 49 45)"
         />
-        <path d="M20 -58 V-36 A6 6 0 0 0 26 -30 H48 Z" fill="var(--md-sys-color-primary-container)" />
-        <rect x="-32" y="-22" width="34" height="11" rx="5.5" fill="var(--md-sys-color-tertiary)" />
-        <rect x="-32" y="2" width="60" height="10" rx="5" fill="var(--md-sys-color-primary)" />
-        <rect x="-32" y="20" width="48" height="10" rx="5" fill="var(--md-sys-color-primary)" fillOpacity="0.68" />
-        <rect x="-32" y="38" width="30" height="9" rx="4.5" fill="var(--md-sys-color-primary)" fillOpacity="0.4" />
+        <circle cx="34" cy="194" r="9" fill="var(--md-sys-color-tertiary)" />
+        <path
+          d="M324 148 Q326 172 350 174 Q326 176 324 200 Q322 176 298 174 Q322 172 324 148 Z"
+          fill="var(--md-sys-color-primary)"
+        />
       </g>
 
-      {/* Crisp verified check badge bridging both sheets */}
-      <g className="hero-badge-group" transform="translate(178 164)">
-        <circle r="20" fill="var(--md-sys-color-primary)" />
-        <path
-          d="M-8 0 L-2 6 L9 -6"
-          stroke="var(--md-sys-color-on-primary)"
-          strokeWidth="3.5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
+      {/* High-contrast upper-right coral 9-lobe burst badge with verified check */}
+      <g className="hero-badge-group">
+        <path d={DUP_BURST_PATH} fill="var(--hero-badge-bg)" />
+        <g transform="translate(310 62)">
+          <path
+            d="M-14 1 L-4.5 10.5 L15 -10"
+            stroke="var(--hero-badge-ink)"
+            strokeWidth="6.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </g>
       </g>
     </svg>
   );
