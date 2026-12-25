@@ -1,6 +1,6 @@
 # Duplicate File Cleaner
 
-Find and safely remove exact byte-identical duplicate files of any type across folders. Powered by a 3-stage pipeline (file size bucketing, 4 KiB head/tail sampling, and streaming BLAKE3) with automatic hardlink exclusion so you never waste time or break shared files. Runs completely offline with zero account or background index.
+Find and safely remove exact byte-identical duplicate files of any type across folders. Powered by a 3-stage pipeline (file size bucketing, 4 KiB head/tail sampling, and streaming BLAKE3) with automatic hardlink exclusion so you never waste time or break shared files. Runs completely offline with zero account or background service; fingerprints are cached locally so that repeated scans are faster.
 
 ## Download
 
@@ -38,7 +38,7 @@ Try or install the offline-ready Progressive Web App from [GitHub Pages](https:/
 ## Features
 
 - **3-stage exact-file pipeline**: Pre-buckets by file size (skipping `0 B` placeholders like `.gitkeep`), samples head 4 KiB + tail 4 KiB for files larger than 8 KiB, then hashes surviving candidates with streaming BLAKE3 and re-verifies every match before removal.
-- **Hardlink exclusion**: Automatically identifies hardlinks pointing to the same physical file (`dev + ino` on Unix, volume serial + file index on Windows) and excludes them from duplicate groups.
+- **Hardlink exclusion**: Automatically identifies hardlinks pointing to the same physical file (`dev + ino` on Unix, volume serial + file index on Windows) and excludes them from duplicate groups. **Settings → Include hard links** lists them anyway; removing one frees no space.
 - **Categories & minimum size filters**: Toggle `Images`, `Video`, `Audio`, `Documents`, `Archives`, and `Other` (all enabled by default, including extensionless files), plus minimum file size presets (`Any (> 0 B)`, `≥ 100 KB`, `≥ 1 MB`, `≥ 10 MB`, `≥ 100 MB`).
 - **Folder modes & keep rules**: **Duplicates** and **Compare** (protect reference Libraries), multi-level tie-breaking rules, Undo, search filtering, and color-coded file-type badges.
 - **Safe cleanup & verified updates**: Trash (desktop), quarantine Folder move (with collision numbering and optional empty-subfolder pruning), permanent Delete, portable self-install, and Ed25519-verified manual updates.

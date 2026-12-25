@@ -23,14 +23,14 @@ export const FILE_CLEANER_CONFIG: CleanerAppConfig = {
   androidStorageMode: "saf",
   scanModes: "exact_file_only",
   exactFileDescriptionNative:
-    "Exact file · Size bucketing, 4 KB head/tail sampling, streaming BLAKE3, and hardlink exclusion",
+    "Exact file · Size bucketing, 4 KB head/tail sampling, and streaming BLAKE3",
   exactFileDescriptionWeb:
     "Exact file · Size bucketing, 4 KB head/tail sampling, and SHA-256 verification",
   formatFilterMode: "categories_with_other",
   formatFilterTitle: "Categories",
   formatHelpTitle: "File categories",
   formatHelpNote:
-    "All categories (including Other) are enabled by default to scan every non-empty file. Hardlinks pointing to the same physical file are excluded on desktop.",
+    "All categories (including Other) are enabled by default to scan every non-empty file. Hard links to the same physical file are left out on desktop unless you include them in Settings.",
   formatGroups: [
     {
       id: "images",
