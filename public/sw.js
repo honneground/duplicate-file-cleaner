@@ -1,6 +1,6 @@
 // Every app of the family is served from the same origin and therefore shares one CacheStorage.
 const APP = "duplicate-file-cleaner";
-const CACHE_NAME = `${APP}-v2`;
+const CACHE_NAME = `${APP}-v3`;
 /** Names used by earlier versions, some of them by several apps at once. */
 const LEGACY_CACHES = ["dic-pwa-v1", "dfc-pwa-v1"];
 const PRECACHE_URLS = [
